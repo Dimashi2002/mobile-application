@@ -1,0 +1,27 @@
+{
+  "name": "growup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GrowUp - Campus & Education Tech Platform for Browsing and Saving Online Courses & Campus Events",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start": "cd frontend && expo start",
+    "start:frontend": "cd frontend && expo start",
+    "start:backend": "cd backend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "setup:db": "cd backend && npm run auto-setup",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "clean": "rm -rf node_modules frontend/node_modules backend/node_modules"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "mobile-app",
+    "course-finder"
+  ],
+  "author": "",
+  "license": "ISC"
+}
